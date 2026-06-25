@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đảo Ngược Vị Trí Hiển Thị (Z-Pattern Layout)</title>
+    <style>
+      h2 {
+        text-align: center;
+        text-transform: capitalize;
+      }
+
+      .container {
+        margin: 20px;
+        padding: 10px;
+      }
+      .card {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        height: 200px;
+        margin-bottom: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        gap: 20px;
+      }
+      h3 {
+        color: rgb(45, 23, 101);
+      }
+
+      p {
+        line-height: 1.5;
+      }
+      img {
+        height: 200px;
+        border-radius: 10px;
+      }
+
+      .card:nth-child(2) {
+        flex-direction: row-reverse;
+        padding-left: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Các dự án nổi bật</h2>
+    <div class="container">
+      <div class="card">
+        <img src="/Du-an-web.jpg" alt="Dự án Web App E-commerce" />
+        <div class="info">
+          <h3>Dự án Web App E-commerce</h3>
+          <p>
+            Hệ thống quản lý bán hàng toàn diện, tích hợp thanh toán trực tuyến,
+            giỏ hàng minh bạch và quản lý kho thông minh. Ứng dụng xây dựng trên
+            React đem lại tốc độ nhanh và trải nghiệm mượt mà.
+          </p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="/Du-an-data.jpg" alt="Dự án Data Dashboard ERP" />
+        <div class="info">
+          <h3>Dự án Data Dashboard ERP</h3>
+          <p>
+            Bảng điều khiển phân tích dữ liệu trực quan cho doanh nghiệp. Cho
+            phép người dùng tùy chỉnh báo cáo1, thống kê doanh thu theo thời
+            gian thực với biểu đồ tương tác 3D mạnh mẽ
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
